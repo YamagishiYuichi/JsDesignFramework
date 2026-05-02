@@ -1,0 +1,14 @@
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /ant/
+
+  # 実在するファイル・ディレクトリはそのまま配信
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+
+  # それ以外は index.html にフォールバック（クライアントサイドルーティング用）
+  RewriteRule ^ index.html [L]
+</IfModule>
