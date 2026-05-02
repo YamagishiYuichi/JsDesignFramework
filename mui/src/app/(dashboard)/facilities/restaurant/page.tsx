@@ -1,6 +1,6 @@
 'use client'
 import Container from '@mui/material/Container'
-import Grid from '@mui/material/Grid'
+import Grid from '@mui/material/Grid2'
 import Card from '@mui/material/Card'
 import CardContent from '@mui/material/CardContent'
 import Typography from '@mui/material/Typography'
@@ -59,7 +59,7 @@ export default function RestaurantPage() {
             {menuItems
               .filter((m) => m.category === cat)
               .map((item) => (
-                <Grid item xs={12} sm={6} md={6} key={item.name}>
+                <Grid size={{ xs: 12, sm: 6, md: 6 }} key={item.name}>
                   <Card
                     elevation={0}
                     sx={{

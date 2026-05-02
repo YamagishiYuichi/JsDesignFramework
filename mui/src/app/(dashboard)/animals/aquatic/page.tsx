@@ -1,6 +1,6 @@
 'use client'
 import Container from '@mui/material/Container'
-import Grid from '@mui/material/Grid'
+import Grid from '@mui/material/Grid2'
 import Card from '@mui/material/Card'
 import CardContent from '@mui/material/CardContent'
 import CardActions from '@mui/material/CardActions'
@@ -84,7 +84,7 @@ export default function AquaticPage() {
 
       <Grid container spacing={3}>
         {animals.map((animal) => (
-          <Grid item xs={12} sm={6} md={4} key={animal.name}>
+          <Grid size={{ xs: 12, sm: 6, md: 4 }} key={animal.name}>
             <Card
               elevation={0}
               sx={{

@@ -2,7 +2,7 @@
 import { useRouter } from 'next/navigation'
 import Box from '@mui/material/Box'
 import Container from '@mui/material/Container'
-import Grid from '@mui/material/Grid'
+import Grid from '@mui/material/Grid2'
 import Card from '@mui/material/Card'
 import CardActionArea from '@mui/material/CardActionArea'
 import CardContent from '@mui/material/CardContent'
@@ -51,7 +51,7 @@ export default function HomePage() {
       {/* Stats */}
       <Grid container spacing={3} sx={{ mb: 4 }}>
         {stats.map((s) => (
-          <Grid item xs={12} sm={6} md={3} key={s.label}>
+          <Grid size={{ xs: 12, sm: 6, md: 3 }} key={s.label}>
             <Paper
               elevation={0}
               sx={{
@@ -81,13 +81,13 @@ export default function HomePage() {
 
       <Grid container spacing={3}>
         {/* Category Links */}
-        <Grid item xs={12} md={8}>
+        <Grid size={{ xs: 12, md: 8 }}>
           <Typography variant="h5" sx={{ mb: 2 }}>
             カテゴリー
           </Typography>
           <Grid container spacing={2}>
             {categories.map((cat) => (
-              <Grid item xs={12} sm={6} key={cat.path}>
+              <Grid size={{ xs: 12, sm: 6 }} key={cat.path}>
                 <Card
                   elevation={0}
                   sx={{
@@ -136,7 +136,7 @@ export default function HomePage() {
         </Grid>
 
         {/* News */}
-        <Grid item xs={12} md={4}>
+        <Grid size={{ xs: 12, md: 4 }}>
           <Typography variant="h5" sx={{ mb: 2 }}>
             お知らせ
           </Typography>

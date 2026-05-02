@@ -3,7 +3,7 @@ import Container from '@mui/material/Container'
 import Box from '@mui/material/Box'
 import Typography from '@mui/material/Typography'
 import Paper from '@mui/material/Paper'
-import Grid from '@mui/material/Grid'
+import Grid from '@mui/material/Grid2'
 import Chip from '@mui/material/Chip'
 
 const zones = [
@@ -140,7 +140,7 @@ export default function MapPage() {
       <Typography variant="h6" sx={{ mb: 2 }}>施設一覧</Typography>
       <Grid container spacing={2}>
         {facilities.map((f) => (
-          <Grid item xs={12} sm={6} md={4} key={f.name}>
+          <Grid size={{ xs: 12, sm: 6, md: 4 }} key={f.name}>
             <Paper
               elevation={0}
               sx={{
